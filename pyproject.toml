@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nsw-house-price-predictor"
+version = "0.1.0"
+description = "NSW Property Sales Data Extraction - Hobby Project"
+authors = [{name = "Ranjith"}]
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter",
+    "ipykernel",
+]
